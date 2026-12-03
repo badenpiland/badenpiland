@@ -6,7 +6,7 @@
       <stop offset="100%" stop-color="#f3f5fa"/>
     </linearGradient>
     <radialGradient id="greenGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 195) rotate(-18) scale(340 175)">
-      <stop offset="0%" stop-color="#485e30" stop-opacity="0.11"/>
+      <stop offset="0%" stop-color="#485e30" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#485e30" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(770 72) rotate(15) scale(280 165)">
@@ -63,7 +63,7 @@
     <line x1="0" y1="36" x2="900" y2="36" stroke="#d5dbe8" stroke-width="1"/>
 
     <!-- Window title -->
-    <text x="24" y="22" class="mono" font-size="11.5" fill="#343b58">omarchy <tspan fill="#9699a3">//</tspan> <tspan fill="#485e30" font-weight="600">badenpiland</tspan></text>
+    <text x="24" y="22" class="mono" font-size="11.5" font-weight="600" fill="#485e30">~/<tspan fill="#1a1b26">badenpiland</tspan></text>
 
     <!-- Right status items -->
     <circle cx="722" cy="18" r="3.5" fill="#485e30" class="pulse"/>
@@ -83,7 +83,7 @@
 
       <!-- Main tagline -->
       <text x="0" y="96" class="sans" font-size="16.5" font-weight="500" fill="#343b58">
-        Enterprise support team lead. Building tools &amp; themes for <tspan fill="#3d6b26" font-weight="700">Omarchy</tspan>.
+        Enterprise support team lead. Building small Linux tools &amp; themes.
       </text>
 
       <!-- Secondary line -->
@@ -92,7 +92,7 @@
       </text>
     </g>
 
-    <!-- Right column: Mini Omarchy Terminal Card -->
+    <!-- Right column: Mini Terminal Card -->
     <g transform="translate(592, 56)">
       <rect x="0" y="0" width="272" height="154" rx="10" fill="#ffffff" stroke="#d5dbe8" stroke-width="1"/>
       <!-- Mini titlebar -->
@@ -102,15 +102,15 @@
       <circle cx="14" cy="13" r="4" fill="#d93829"/>
       <circle cx="28" cy="13" r="4" fill="#d19a26"/>
       <circle cx="42" cy="13" r="4" fill="#485e30"/>
-      <text x="136" y="16.5" text-anchor="middle" class="mono" font-size="10" fill="#6b7089">omarchy-status</text>
+      <text x="136" y="16.5" text-anchor="middle" class="mono" font-size="10" fill="#6b7089">profile.toml</text>
 
       <!-- Terminal content -->
       <g transform="translate(14, 45)">
         <text x="0" y="0" class="mono" font-size="11" font-weight="700" fill="#3d6b26">❯</text>
-        <text x="13" y="0" class="mono" font-size="11" font-weight="600" fill="#1a1b26">omarchy --info</text>
+        <text x="13" y="0" class="mono" font-size="11" font-weight="600" fill="#1a1b26">cat profile.toml</text>
 
-        <text x="0" y="23" class="mono" font-size="10.5" font-weight="600" fill="#34548a">OS</text>
-        <text x="76" y="23" class="mono" font-size="10.5" fill="#1a1b26">Omarchy Linux</text>
+        <text x="0" y="23" class="mono" font-size="10.5" font-weight="600" fill="#34548a">ROLE</text>
+        <text x="76" y="23" class="mono" font-size="10.5" fill="#1a1b26">Support Team Lead</text>
 
         <text x="0" y="42" class="mono" font-size="10.5" font-weight="600" fill="#34548a">WORKFLOW</text>
         <text x="76" y="42" class="mono" font-size="10.5" fill="#1a1b26">Spec → AI → Ship</text>
@@ -119,7 +119,7 @@
         <text x="76" y="61" class="mono" font-size="10.5" fill="#565a6e">Linux · 3DP · Lab</text>
 
         <!-- Palette swatches -->
-        <text x="0" y="88" class="mono" font-size="10" fill="#8990b3">PALETTE</text>
+        <text x="0" y="88" class="mono" font-size="10" fill="#8990b3">COLORS</text>
         <rect x="76" y="78" width="26" height="12" rx="3" fill="#485e30" class="sw1"/>
         <rect x="107" y="78" width="26" height="12" rx="3" fill="#34548a" class="sw2"/>
         <rect x="138" y="78" width="26" height="12" rx="3" fill="#5a4a78" class="sw3"/>
