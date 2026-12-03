@@ -93,8 +93,8 @@
     </g>
 
     <!-- Right column: Mini Terminal Card -->
-    <g transform="translate(592, 56)">
-      <rect x="0" y="0" width="272" height="154" rx="10" fill="#11121c" stroke="#2f3549" stroke-width="1"/>
+    <g transform="translate(592, 64)">
+      <rect x="0" y="0" width="272" height="138" rx="10" fill="#11121c" stroke="#2f3549" stroke-width="1"/>
       <!-- Mini titlebar -->
       <rect x="0" y="0" width="272" height="26" rx="10" fill="#191b29"/>
       <rect x="0" y="16" width="272" height="10" fill="#191b29"/>
@@ -105,26 +105,23 @@
       <text x="136" y="16.5" text-anchor="middle" class="mono" font-size="10" fill="#787c99">profile.toml</text>
 
       <!-- Terminal content -->
-      <g transform="translate(14, 45)">
-        <text x="0" y="0" class="mono" font-size="11" fill="#9ece6a">❯</text>
-        <text x="13" y="0" class="mono" font-size="11" fill="#c0caf5">cat profile.toml</text>
+      <g transform="translate(14, 48)">
+        <text x="0" y="4" class="mono" font-size="10.5" fill="#7aa2f7">ROLE</text>
+        <text x="76" y="4" class="mono" font-size="10.5" fill="#c0caf5">Support Team Lead</text>
 
-        <text x="0" y="23" class="mono" font-size="10.5" fill="#7aa2f7">ROLE</text>
-        <text x="76" y="23" class="mono" font-size="10.5" fill="#c0caf5">Support Team Lead</text>
+        <text x="0" y="25" class="mono" font-size="10.5" fill="#7aa2f7">WORKFLOW</text>
+        <text x="76" y="25" class="mono" font-size="10.5" fill="#c0caf5">Spec → AI → Ship</text>
 
-        <text x="0" y="42" class="mono" font-size="10.5" fill="#7aa2f7">WORKFLOW</text>
-        <text x="76" y="42" class="mono" font-size="10.5" fill="#c0caf5">Spec → AI → Ship</text>
-
-        <text x="0" y="61" class="mono" font-size="10.5" fill="#7aa2f7">INTERESTS</text>
-        <text x="76" y="61" class="mono" font-size="10.5" fill="#a9b1d6">Linux · 3DP · Lab</text>
+        <text x="0" y="46" class="mono" font-size="10.5" fill="#7aa2f7">INTERESTS</text>
+        <text x="76" y="46" class="mono" font-size="10.5" fill="#a9b1d6">Linux · 3DP · Lab</text>
 
         <!-- Palette swatches -->
-        <text x="0" y="88" class="mono" font-size="10" fill="#565f89">COLORS</text>
-        <rect x="76" y="78" width="26" height="12" rx="3" fill="#9ece6a" class="sw1"/>
-        <rect x="107" y="78" width="26" height="12" rx="3" fill="#7aa2f7" class="sw2"/>
-        <rect x="138" y="78" width="26" height="12" rx="3" fill="#bb9af7" class="sw3"/>
-        <rect x="169" y="78" width="26" height="12" rx="3" fill="#e0af68" class="sw4"/>
-        <rect x="200" y="78" width="26" height="12" rx="3" fill="#d93829" class="sw5"/>
+        <text x="0" y="75" class="mono" font-size="10" fill="#565f89">COLORS</text>
+        <rect x="76" y="65" width="26" height="12" rx="3" fill="#9ece6a" class="sw1"/>
+        <rect x="107" y="65" width="26" height="12" rx="3" fill="#7aa2f7" class="sw2"/>
+        <rect x="138" y="65" width="26" height="12" rx="3" fill="#bb9af7" class="sw3"/>
+        <rect x="169" y="65" width="26" height="12" rx="3" fill="#e0af68" class="sw4"/>
+        <rect x="200" y="65" width="26" height="12" rx="3" fill="#d93829" class="sw5"/>
       </g>
     </g>
 
