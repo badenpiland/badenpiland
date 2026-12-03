@@ -28,7 +28,7 @@ Small tools and desktop themes, mostly built for [Omarchy](https://omarchy.org) 
         <a href="https://github.com/badenpiland/omareader/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/badenpiland/omareader?style=flat-square&color=e0af68&labelColor=1a1b26"></a>
         <a href="https://github.com/badenpiland/omareader/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/badenpiland/omareader?style=flat-square&color=7aa2f7&labelColor=1a1b26"></a>
       </p>
-      <p><strong>Desktop themes for the web.</strong> A Chromium extension + native host that repaints every web page to match your active desktop theme and recolors live when you switch themes.</p>
+      <p><strong>Omarchy themes for the web.</strong> A Chromium extension + native host that repaints every web page to match your active desktop theme and recolors live when you switch themes.</p>
       <ul>
         <li><strong>Live theme sync</strong> across Chromium, Chrome, Brave, Brave Origin &amp; Edge</li>
         <li><strong>True palette matching</strong> so links, buttons &amp; surfaces match your desktop</li>
