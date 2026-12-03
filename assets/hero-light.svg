@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="268" viewBox="0 0 900 268" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" fill="none">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="268" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="236" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#f7f8fc"/>
       <stop offset="55%" stop-color="#ffffff"/>
       <stop offset="100%" stop-color="#f3f5fa"/>
     </linearGradient>
-    <radialGradient id="greenGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 220) rotate(-18) scale(340 190)">
+    <radialGradient id="greenGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 195) rotate(-18) scale(340 175)">
       <stop offset="0%" stop-color="#485e30" stop-opacity="0.11"/>
       <stop offset="100%" stop-color="#485e30" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(770 80) rotate(15) scale(280 180)">
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(770 72) rotate(15) scale(280 165)">
       <stop offset="0%" stop-color="#34548a" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#34548a" stop-opacity="0"/>
     </radialGradient>
@@ -24,7 +24,7 @@
       <stop offset="100%" stop-color="#8f5e15"/>
     </linearGradient>
     <clipPath id="cardClip">
-      <rect x="0.5" y="0.5" width="899" height="267" rx="14"/>
+      <rect x="0.5" y="0.5" width="899" height="235" rx="14"/>
     </clipPath>
     <style>
       .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
@@ -53,36 +53,26 @@
 
   <g clip-path="url(#cardClip)">
     <!-- Base & ambient gradients -->
-    <rect width="900" height="268" fill="url(#bgGrad)"/>
-    <rect width="900" height="268" fill="url(#dotGrid)"/>
-    <rect width="900" height="268" fill="url(#greenGlow)"/>
-    <rect width="900" height="268" fill="url(#blueGlow)"/>
+    <rect width="900" height="236" fill="url(#bgGrad)"/>
+    <rect width="900" height="236" fill="url(#dotGrid)"/>
+    <rect width="900" height="236" fill="url(#greenGlow)"/>
+    <rect width="900" height="236" fill="url(#blueGlow)"/>
 
-    <!-- Waybar-inspired top status bar -->
-    <rect x="0" y="0" width="900" height="38" fill="#eef1f7"/>
-    <line x1="0" y1="38" x2="900" y2="38" stroke="#d5dbe8" stroke-width="1"/>
-
-    <!-- Workspace pills -->
-    <rect x="18" y="9" width="24" height="20" rx="5" fill="#485e30"/>
-    <text x="30" y="23" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#ffffff">1</text>
-    <rect x="48" y="9" width="24" height="20" rx="5" fill="#ffffff" stroke="#cfd6e4" stroke-width="1"/>
-    <text x="60" y="23" text-anchor="middle" class="mono" font-size="11" fill="#34548a">2</text>
-    <rect x="78" y="9" width="24" height="20" rx="5" fill="#ffffff" stroke="#cfd6e4" stroke-width="1"/>
-    <text x="90" y="23" text-anchor="middle" class="mono" font-size="11" fill="#8990b3">3</text>
-    <rect x="108" y="9" width="24" height="20" rx="5" fill="#ffffff" stroke="#cfd6e4" stroke-width="1"/>
-    <text x="120" y="23" text-anchor="middle" class="mono" font-size="11" fill="#8990b3">4</text>
+    <!-- Top bar -->
+    <rect x="0" y="0" width="900" height="36" fill="#eef1f7"/>
+    <line x1="0" y1="36" x2="900" y2="36" stroke="#d5dbe8" stroke-width="1"/>
 
     <!-- Window title -->
-    <text x="148" y="23" class="mono" font-size="11.5" fill="#343b58">omarchy <tspan fill="#9699a3">//</tspan> <tspan fill="#485e30" font-weight="600">badenpiland</tspan></text>
+    <text x="24" y="22" class="mono" font-size="11.5" fill="#343b58">omarchy <tspan fill="#9699a3">//</tspan> <tspan fill="#485e30" font-weight="600">badenpiland</tspan></text>
 
     <!-- Right status items -->
-    <circle cx="655" cy="19" r="3.5" fill="#485e30" class="pulse"/>
-    <text x="665" y="23" class="mono" font-size="11" fill="#343b58">shipping for omarchy</text>
-    <text x="814" y="23" class="mono" font-size="11" fill="#b4b9c7">|</text>
-    <text x="826" y="23" class="mono" font-size="11" fill="#34548a" font-weight="600">NC, USA</text>
+    <circle cx="722" cy="18" r="3.5" fill="#485e30" class="pulse"/>
+    <text x="732" y="22" class="mono" font-size="11" fill="#343b58">building</text>
+    <text x="798" y="22" class="mono" font-size="11" fill="#b4b9c7">|</text>
+    <text x="812" y="22" class="mono" font-size="11" fill="#34548a" font-weight="600">NC, USA</text>
 
     <!-- Left column: Identity -->
-    <g transform="translate(36, 72)">
+    <g transform="translate(36, 70)">
       <!-- Prompt eyebrow -->
       <text x="0" y="14" class="mono" font-size="13" font-weight="700" fill="#485e30">$</text>
       <text x="14" y="14" class="mono" font-size="13" font-weight="600" fill="#34548a">whoami</text>
@@ -92,34 +82,19 @@
       <text x="0" y="64" class="sans" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#1a1b26">Baden Piland</text>
 
       <!-- Main tagline -->
-      <text x="0" y="96" class="sans" font-size="17" font-weight="500" fill="#343b58">
-        Building tools, themes &amp; packages for <tspan fill="#3d6b26" font-weight="700">Omarchy</tspan>.
+      <text x="0" y="96" class="sans" font-size="16.5" font-weight="500" fill="#343b58">
+        Enterprise support team lead. Building tools &amp; themes for <tspan fill="#3d6b26" font-weight="700">Omarchy</tspan>.
       </text>
 
       <!-- Secondary line -->
       <text x="0" y="122" class="sans" font-size="13.5" fill="#565a6e">
-        Support team lead by day · Spec, direct AI agents, test &amp; ship by night · Dad
+        16+ years in tech support · Spec, direct AI agents, test &amp; ship · Dad
       </text>
-
-      <!-- Pills row -->
-      <g transform="translate(0, 142)">
-        <rect x="0" y="0" width="92" height="24" rx="6" fill="#edf4e6" stroke="#485e30" stroke-opacity="0.35" stroke-width="1"/>
-        <text x="46" y="16" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#3d6b26">omareader</text>
-
-        <rect x="100" y="0" width="88" height="24" rx="6" fill="#eaf0fa" stroke="#34548a" stroke-opacity="0.35" stroke-width="1"/>
-        <text x="144" y="16" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#34548a">omasword</text>
-
-        <rect x="196" y="0" width="118" height="24" rx="6" fill="#fbeceb" stroke="#b93225" stroke-opacity="0.35" stroke-width="1"/>
-        <text x="255" y="16" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#b93225">omaclaus-theme</text>
-
-        <rect x="322" y="0" width="96" height="24" rx="6" fill="#f1f3f8" stroke="#cfd6e4" stroke-width="1"/>
-        <text x="370" y="16" text-anchor="middle" class="mono" font-size="11" fill="#565a6e">16+ yrs ops</text>
-      </g>
     </g>
 
     <!-- Right column: Mini Omarchy Terminal Card -->
-    <g transform="translate(592, 62)">
-      <rect x="0" y="0" width="272" height="176" rx="10" fill="#ffffff" stroke="#d5dbe8" stroke-width="1"/>
+    <g transform="translate(592, 56)">
+      <rect x="0" y="0" width="272" height="154" rx="10" fill="#ffffff" stroke="#d5dbe8" stroke-width="1"/>
       <!-- Mini titlebar -->
       <rect x="0" y="0" width="272" height="26" rx="10" fill="#eef1f7"/>
       <rect x="0" y="16" width="272" height="10" fill="#eef1f7"/>
@@ -130,40 +105,33 @@
       <text x="136" y="16.5" text-anchor="middle" class="mono" font-size="10" fill="#6b7089">omarchy-status</text>
 
       <!-- Terminal content -->
-      <g transform="translate(14, 44)">
+      <g transform="translate(14, 45)">
         <text x="0" y="0" class="mono" font-size="11" font-weight="700" fill="#3d6b26">❯</text>
-        <text x="13" y="0" class="mono" font-size="11" font-weight="600" fill="#1a1b26">omarchy --focus</text>
+        <text x="13" y="0" class="mono" font-size="11" font-weight="600" fill="#1a1b26">omarchy --info</text>
 
-        <text x="0" y="22" class="mono" font-size="10.5" font-weight="600" fill="#34548a">OS</text>
-        <text x="76" y="22" class="mono" font-size="10.5" fill="#1a1b26">Omarchy Linux</text>
+        <text x="0" y="23" class="mono" font-size="10.5" font-weight="600" fill="#34548a">OS</text>
+        <text x="76" y="23" class="mono" font-size="10.5" fill="#1a1b26">Omarchy Linux</text>
 
-        <text x="0" y="40" class="mono" font-size="10.5" font-weight="600" fill="#34548a">WORKFLOW</text>
-        <text x="76" y="40" class="mono" font-size="10.5" fill="#1a1b26">Spec → AI → Ship</text>
+        <text x="0" y="42" class="mono" font-size="10.5" font-weight="600" fill="#34548a">WORKFLOW</text>
+        <text x="76" y="42" class="mono" font-size="10.5" fill="#1a1b26">Spec → AI → Ship</text>
 
-        <text x="0" y="58" class="mono" font-size="10.5" font-weight="600" fill="#34548a">FLAGSHIP</text>
-        <text x="76" y="58" class="mono" font-size="10.5" font-weight="600" fill="#3d6b26">omareader v0.4.4</text>
-
-        <text x="0" y="76" class="mono" font-size="10.5" font-weight="600" fill="#34548a">INTERESTS</text>
-        <text x="76" y="76" class="mono" font-size="10.5" fill="#565a6e">Linux · 3DP · Lab</text>
+        <text x="0" y="61" class="mono" font-size="10.5" font-weight="600" fill="#34548a">INTERESTS</text>
+        <text x="76" y="61" class="mono" font-size="10.5" fill="#565a6e">Linux · 3DP · Lab</text>
 
         <!-- Palette swatches -->
-        <text x="0" y="101" class="mono" font-size="10" fill="#8990b3">PALETTE</text>
-        <rect x="76" y="91" width="26" height="12" rx="3" fill="#485e30" class="sw1"/>
-        <rect x="107" y="91" width="26" height="12" rx="3" fill="#34548a" class="sw2"/>
-        <rect x="138" y="91" width="26" height="12" rx="3" fill="#5a4a78" class="sw3"/>
-        <rect x="169" y="91" width="26" height="12" rx="3" fill="#8f5e15" class="sw4"/>
-        <rect x="200" y="91" width="26" height="12" rx="3" fill="#c0392b" class="sw5"/>
-
-        <text x="0" y="121" class="mono" font-size="10" fill="#8990b3">STATE</text>
-        <circle cx="81" cy="117" r="3" fill="#3d6b26" class="pulse"/>
-        <text x="90" y="121" class="mono" font-size="10" font-weight="600" fill="#3d6b26">active · open to PRs</text>
+        <text x="0" y="88" class="mono" font-size="10" fill="#8990b3">PALETTE</text>
+        <rect x="76" y="78" width="26" height="12" rx="3" fill="#485e30" class="sw1"/>
+        <rect x="107" y="78" width="26" height="12" rx="3" fill="#34548a" class="sw2"/>
+        <rect x="138" y="78" width="26" height="12" rx="3" fill="#5a4a78" class="sw3"/>
+        <rect x="169" y="78" width="26" height="12" rx="3" fill="#8f5e15" class="sw4"/>
+        <rect x="200" y="78" width="26" height="12" rx="3" fill="#c0392b" class="sw5"/>
       </g>
     </g>
 
     <!-- Bottom accent bar -->
-    <rect x="0" y="264" width="900" height="4" fill="url(#accentBar)"/>
+    <rect x="0" y="232" width="900" height="4" fill="url(#accentBar)"/>
   </g>
 
   <!-- Crisp outer border -->
-  <rect x="0.5" y="0.5" width="899" height="267" rx="14" stroke="#d5dbe8" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="235" rx="14" stroke="#d5dbe8" stroke-width="1"/>
 </svg>

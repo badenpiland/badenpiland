@@ -17,7 +17,7 @@
 
 ## Built for [Omarchy](https://omarchy.org)
 
-### Flagship — [`omareader`](https://github.com/badenpiland/omareader)
+### [`omareader`](https://github.com/badenpiland/omareader)
 
 <table>
   <tr>
