@@ -51,22 +51,19 @@
   <tr>
     <td width="50%" valign="top">
       <p align="center">
-        <a href="https://github.com/badenpiland/proton-apps-updater">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/proton-preview-dark.svg">
-            <source media="(prefers-color-scheme: light)" srcset="assets/proton-preview-light.svg">
-            <img alt="proton-apps-updater terminal checklist" src="assets/proton-preview-dark.svg" width="100%">
-          </picture>
+        <a href="https://github.com/badenpiland/omasword">
+          <img src="https://raw.githubusercontent.com/badenpiland/omasword/main/assets/social-preview.png" alt="omasword — A terminal Bible reader for Omarchy" width="100%">
         </a>
       </p>
-      <h3><a href="https://github.com/badenpiland/proton-apps-updater">proton-apps-updater</a></h3>
+      <h3><a href="https://github.com/badenpiland/omasword">omasword</a></h3>
       <p>
-        <img alt="Shell" src="https://img.shields.io/badge/Shell-pacman%20%2B%20Omarchy%20Menu-7aa2f7?style=flat-square&labelColor=1a1b26">
-        <img alt="Zero AUR" src="https://img.shields.io/badge/source-official%20only-9ece6a?style=flat-square&labelColor=1a1b26">
+        <a href="https://github.com/badenpiland/omasword/releases"><img alt="Release" src="https://img.shields.io/github/v/release/badenpiland/omasword?style=flat-square&label=release&color=9ece6a&labelColor=1a1b26"></a>
+        <img alt="Go + Bubble Tea" src="https://img.shields.io/badge/Go-Bubble%20Tea-7aa2f7?style=flat-square&labelColor=1a1b26">
       </p>
-      <p>Install, update, and remove Proton's Linux suite (Mail, Pass, Authenticator, Meet, Drive CLI, Pass CLI, VPN &amp; Bridge) on Omarchy strictly from <strong>official Proton feeds</strong> and Arch repos — zero AUR, checksum-verified, packaged natively for <code>pacman</code>, and wired into the Omarchy menu.</p>
-      <pre lang="bash">git clone https://github.com/badenpiland/proton-apps-updater.git
-cd proton-apps-updater &amp;&amp; ./install.sh</pre>
+      <p>A terminal Bible reader for Omarchy built with <strong>Go + Bubble Tea</strong>. Follows your active desktop theme live via <code>omarchy theme set</code>, caches public-domain translations offline (BSB default), supports ESV with your own key, and offers multi-pane parallel reading with full mouse and vim-style keyboard controls.</p>
+      <pre lang="bash">git clone https://github.com/badenpiland/omasword.git
+cd omasword &amp;&amp; go build -o omasword ./cmd/omasword
+install -Dm755 omasword ~/.local/bin/omasword</pre>
     </td>
     <td width="50%" valign="top">
       <p align="center">
@@ -95,7 +92,6 @@ cd proton-apps-updater &amp;&amp; ./install.sh</pre>
 | [`omacom/omarchy-pkgs`](https://github.com/omacom/omarchy-pkgs/pull/1120) | Add `omareader-bin` package for live web theme sync (`#1120`) | ![Open](https://img.shields.io/badge/PR-open-9ece6a?style=flat-square&labelColor=1a1b26) |
 | [`nixfred/blip`](https://github.com/nixfred/blip/pull/96) | Keep mixed 1:1 chats on iMessage when `prefer_imessage=on` (`#96`) | ![Merged](https://img.shields.io/badge/PR-merged-bb9af7?style=flat-square&labelColor=1a1b26) |
 | [`jankeesvw/omarchy-workspace-name`](https://github.com/jankeesvw/omarchy-workspace-name/pull/12) | Add `maxShown`, `alwaysShown 0`, and updated monitor-workspaces path (`#12`) | ![Open](https://img.shields.io/badge/PR-open-9ece6a?style=flat-square&labelColor=1a1b26) |
-| [`omasword`](https://github.com/badenpiland/omasword/pull/30) | Preserve unreadable `config.json` instead of overwriting it (`#30`) | ![Merged](https://img.shields.io/badge/PR-merged-bb9af7?style=flat-square&labelColor=1a1b26) |
 
 ---
 
