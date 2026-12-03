@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" fill="none">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="236" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#f7f8fc"/>
+      <stop offset="0%" stop-color="#faf8f3"/>
       <stop offset="55%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f3f5fa"/>
+      <stop offset="100%" stop-color="#f5f2eb"/>
     </linearGradient>
-    <radialGradient id="greenGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 195) rotate(-18) scale(340 175)">
-      <stop offset="0%" stop-color="#485e30" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#485e30" stop-opacity="0"/>
+    <radialGradient id="pineGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 195) rotate(-18) scale(340 175)">
+      <stop offset="0%" stop-color="#2e8b57" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#2e8b57" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(770 72) rotate(15) scale(280 165)">
-      <stop offset="0%" stop-color="#34548a" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#34548a" stop-opacity="0"/>
+    <radialGradient id="santaGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(770 72) rotate(15) scale(280 165)">
+      <stop offset="0%" stop-color="#d93829" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#d93829" stop-opacity="0"/>
     </radialGradient>
     <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#8990b3" opacity="0.24"/>
+      <circle cx="1.5" cy="1.5" r="1" fill="#968f80" opacity="0.26"/>
     </pattern>
     <linearGradient id="accentBar" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#485e30"/>
-      <stop offset="28%" stop-color="#166775"/>
-      <stop offset="56%" stop-color="#34548a"/>
-      <stop offset="80%" stop-color="#5a4a78"/>
-      <stop offset="100%" stop-color="#8f5e15"/>
+      <stop offset="0%" stop-color="#d93829"/>
+      <stop offset="28%" stop-color="#c98a32"/>
+      <stop offset="56%" stop-color="#2e8b57"/>
+      <stop offset="80%" stop-color="#8c5a32"/>
+      <stop offset="100%" stop-color="#9e2a2b"/>
     </linearGradient>
     <clipPath id="cardClip">
       <rect x="0.5" y="0.5" width="899" height="235" rx="14"/>
@@ -55,73 +55,73 @@
     <!-- Base & ambient gradients -->
     <rect width="900" height="236" fill="url(#bgGrad)"/>
     <rect width="900" height="236" fill="url(#dotGrid)"/>
-    <rect width="900" height="236" fill="url(#greenGlow)"/>
-    <rect width="900" height="236" fill="url(#blueGlow)"/>
+    <rect width="900" height="236" fill="url(#pineGlow)"/>
+    <rect width="900" height="236" fill="url(#santaGlow)"/>
 
     <!-- Top bar -->
-    <rect x="0" y="0" width="900" height="36" fill="#eef1f7"/>
-    <line x1="0" y1="36" x2="900" y2="36" stroke="#d5dbe8" stroke-width="1"/>
+    <rect x="0" y="0" width="900" height="36" fill="#f1ece1"/>
+    <line x1="0" y1="36" x2="900" y2="36" stroke="#ddd5c5" stroke-width="1"/>
 
     <!-- Window title -->
-    <text x="24" y="22" class="mono" font-size="11.5" font-weight="600" fill="#485e30">~/<tspan fill="#1a1b26">badenpiland</tspan></text>
+    <text x="24" y="22" class="mono" font-size="11.5" font-weight="600" fill="#226b42">~/<tspan fill="#161a16">badenpiland</tspan></text>
 
     <!-- Right status items -->
-    <circle cx="722" cy="18" r="3.5" fill="#485e30" class="pulse"/>
-    <text x="732" y="22" class="mono" font-size="11" fill="#343b58">building</text>
-    <text x="798" y="22" class="mono" font-size="11" fill="#b4b9c7">|</text>
-    <text x="812" y="22" class="mono" font-size="11" fill="#34548a" font-weight="600">NC, USA</text>
+    <circle cx="722" cy="18" r="3.5" fill="#226b42" class="pulse"/>
+    <text x="732" y="22" class="mono" font-size="11" fill="#3a3730">building</text>
+    <text x="798" y="22" class="mono" font-size="11" fill="#b8afa0">|</text>
+    <text x="812" y="22" class="mono" font-size="11" fill="#a6741e" font-weight="600">NC, USA</text>
 
     <!-- Left column: Identity -->
     <g transform="translate(36, 70)">
       <!-- Prompt eyebrow -->
-      <text x="0" y="14" class="mono" font-size="13" font-weight="700" fill="#485e30">$</text>
-      <text x="14" y="14" class="mono" font-size="13" font-weight="600" fill="#34548a">whoami</text>
-      <rect x="68" y="2" width="7" height="14" rx="1.5" fill="#485e30" class="cursor"/>
+      <text x="0" y="14" class="mono" font-size="13" font-weight="700" fill="#c02d20">$</text>
+      <text x="14" y="14" class="mono" font-size="13" font-weight="600" fill="#a6741e">whoami</text>
+      <rect x="68" y="2" width="7" height="14" rx="1.5" fill="#226b42" class="cursor"/>
 
       <!-- Display Name -->
-      <text x="0" y="64" class="sans" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#1a1b26">Baden Piland</text>
+      <text x="0" y="64" class="sans" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#161a16">Baden Piland</text>
 
       <!-- Main tagline -->
-      <text x="0" y="96" class="sans" font-size="16.5" font-weight="500" fill="#343b58">
+      <text x="0" y="96" class="sans" font-size="16.5" font-weight="500" fill="#3a3730">
         Enterprise support team lead. Building small Linux tools &amp; themes.
       </text>
 
       <!-- Secondary line -->
-      <text x="0" y="122" class="sans" font-size="13.5" fill="#565a6e">
+      <text x="0" y="122" class="sans" font-size="13.5" fill="#6e685c">
         16+ years in tech support · Spec, direct AI agents, test &amp; ship · Dad
       </text>
     </g>
 
     <!-- Right column: Mini Terminal Card -->
     <g transform="translate(592, 64)">
-      <rect x="0" y="0" width="272" height="138" rx="10" fill="#ffffff" stroke="#d5dbe8" stroke-width="1"/>
+      <rect x="0" y="0" width="272" height="138" rx="10" fill="#ffffff" stroke="#ddd5c5" stroke-width="1"/>
       <!-- Mini titlebar -->
-      <rect x="0" y="0" width="272" height="26" rx="10" fill="#eef1f7"/>
-      <rect x="0" y="16" width="272" height="10" fill="#eef1f7"/>
-      <line x1="0" y1="26" x2="272" y2="26" stroke="#d5dbe8" stroke-width="1"/>
+      <rect x="0" y="0" width="272" height="26" rx="10" fill="#f1ece1"/>
+      <rect x="0" y="16" width="272" height="10" fill="#f1ece1"/>
+      <line x1="0" y1="26" x2="272" y2="26" stroke="#ddd5c5" stroke-width="1"/>
       <circle cx="14" cy="13" r="4" fill="#d93829"/>
-      <circle cx="28" cy="13" r="4" fill="#d19a26"/>
-      <circle cx="42" cy="13" r="4" fill="#485e30"/>
-      <text x="136" y="16.5" text-anchor="middle" class="mono" font-size="10" fill="#6b7089">profile.toml</text>
+      <circle cx="28" cy="13" r="4" fill="#c98a32"/>
+      <circle cx="42" cy="13" r="4" fill="#2e8b57"/>
+      <text x="136" y="16.5" text-anchor="middle" class="mono" font-size="10" fill="#7c7669">profile.toml</text>
 
       <!-- Terminal content -->
       <g transform="translate(14, 48)">
-        <text x="0" y="4" class="mono" font-size="10.5" font-weight="600" fill="#34548a">ROLE</text>
-        <text x="76" y="4" class="mono" font-size="10.5" fill="#1a1b26">Support Team Lead</text>
+        <text x="0" y="4" class="mono" font-size="10.5" font-weight="600" fill="#a6741e">ROLE</text>
+        <text x="76" y="4" class="mono" font-size="10.5" fill="#161a16">Support Team Lead</text>
 
-        <text x="0" y="25" class="mono" font-size="10.5" font-weight="600" fill="#34548a">WORKFLOW</text>
-        <text x="76" y="25" class="mono" font-size="10.5" fill="#1a1b26">Spec → AI → Ship</text>
+        <text x="0" y="25" class="mono" font-size="10.5" font-weight="600" fill="#a6741e">WORKFLOW</text>
+        <text x="76" y="25" class="mono" font-size="10.5" fill="#161a16">Spec → AI → Ship</text>
 
-        <text x="0" y="46" class="mono" font-size="10.5" font-weight="600" fill="#34548a">INTERESTS</text>
-        <text x="76" y="46" class="mono" font-size="10.5" fill="#565a6e">Linux · 3DP · Lab</text>
+        <text x="0" y="46" class="mono" font-size="10.5" font-weight="600" fill="#a6741e">INTERESTS</text>
+        <text x="76" y="46" class="mono" font-size="10.5" fill="#6e685c">Linux · 3DP · Lab</text>
 
-        <!-- Palette swatches -->
-        <text x="0" y="75" class="mono" font-size="10" fill="#8990b3">COLORS</text>
-        <rect x="76" y="65" width="26" height="12" rx="3" fill="#485e30" class="sw1"/>
-        <rect x="107" y="65" width="26" height="12" rx="3" fill="#34548a" class="sw2"/>
-        <rect x="138" y="65" width="26" height="12" rx="3" fill="#5a4a78" class="sw3"/>
-        <rect x="169" y="65" width="26" height="12" rx="3" fill="#8f5e15" class="sw4"/>
-        <rect x="200" y="65" width="26" height="12" rx="3" fill="#c0392b" class="sw5"/>
+        <!-- Palette swatches (Omaclaus) -->
+        <text x="0" y="75" class="mono" font-size="10" fill="#8c5a32">COLORS</text>
+        <rect x="76" y="65" width="26" height="12" rx="3" fill="#d93829" class="sw1"/>
+        <rect x="107" y="65" width="26" height="12" rx="3" fill="#2e8b57" class="sw2"/>
+        <rect x="138" y="65" width="26" height="12" rx="3" fill="#e5b84b" class="sw3"/>
+        <rect x="169" y="65" width="26" height="12" rx="3" fill="#c98a32" class="sw4"/>
+        <rect x="200" y="65" width="26" height="12" rx="3" fill="#9e2a2b" class="sw5"/>
       </g>
     </g>
 
@@ -130,5 +130,5 @@
   </g>
 
   <!-- Crisp outer border -->
-  <rect x="0.5" y="0.5" width="899" height="235" rx="14" stroke="#d5dbe8" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="235" rx="14" stroke="#ddd5c5" stroke-width="1"/>
 </svg>
