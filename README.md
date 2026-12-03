@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="Baden Piland — Enterprise support team lead & Linux builder" src="assets/hero-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=2">
+    <img alt="Baden Piland — Enterprise support team lead & Linux builder" src="assets/hero-dark.svg?v=2" width="100%">
   </picture>
 </p>
 
@@ -113,8 +113,8 @@ install -Dm755 omasword ~/.local/bin/omasword</pre>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-    <img alt="badenpiland — badenpiland.com" src="assets/footer-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=2">
+    <img alt="badenpiland — badenpiland.com" src="assets/footer-dark.svg?v=2" width="100%">
   </picture>
 </p>
