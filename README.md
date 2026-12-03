@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://badenpiland.com"><img alt="Website" src="https://img.shields.io/badge/web-badenpiland.com-7aa2f7?style=flat-square&labelColor=1a1b26"></a>
-  <a href="https://x.com/badenpiland"><img alt="X" src="https://img.shields.io/badge/X-@badenpiland-c0caf5?style=flat-square&labelColor=1a1b26&logo=x&logoColor=c0caf5"></a>
+  <a href="https://x.com/badenpiland"><img alt="X" src="https://img.shields.io/badge/-%40badenpiland-c0caf5?style=flat-square&labelColor=1a1b26&logo=x&logoColor=c0caf5"></a>
   <a href="https://www.linkedin.com/in/badenpiland"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-badenpiland-bb9af7?style=flat-square&labelColor=1a1b26&logo=linkedin&logoColor=bb9af7"></a>
 </p>
 
