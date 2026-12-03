@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44" fill="none">
+  <defs>
+    <linearGradient id="accentTop" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#485e30"/>
+      <stop offset="35%" stop-color="#34548a"/>
+      <stop offset="70%" stop-color="#5a4a78"/>
+      <stop offset="100%" stop-color="#8f5e15"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0.5" y="0.5" width="899" height="43" rx="10"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .pulse { animation: pulseDot 2.8s ease-in-out infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="900" height="44" fill="#f3f5fa"/>
+    <rect x="0" y="0" width="900" height="2.5" fill="url(#accentTop)"/>
+    <circle cx="22" cy="24" r="3.5" fill="#3d6b26" class="pulse"/>
+    <text x="34" y="28" class="mono" font-size="11" font-weight="600" fill="#1a1b26">badenpiland</text>
+    <text x="118" y="28" class="mono" font-size="11" fill="#8990b3">·</text>
+    <text x="130" y="28" class="mono" font-size="11" fill="#34548a">AI · 3D Printing · Linux · Homelab · Dogs</text>
+    <text x="880" y="28" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3d6b26">badenpiland.com</text>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="43" rx="10" stroke="#d5dbe8" stroke-width="1"/>
+</svg>
